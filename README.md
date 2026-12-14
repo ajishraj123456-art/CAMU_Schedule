@@ -380,7 +380,7 @@ INDEX1.html
 ```
 
 ## OUTPUT:
-![alt text](image.png)
+<img width="1440" height="796" alt="{771AA47A-3691-4528-A0FA-967DF807AEBF}" src="https://github.com/user-attachments/assets/08bf3601-2e78-46ea-826f-224916e3b3b8" />
 
 ## RESULT:
 A responsive and visually appealing CAMU Schedule web page using Bootstrap is designed successfully.
